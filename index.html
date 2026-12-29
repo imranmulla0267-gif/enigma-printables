@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enigma Printables — Printable Escape Room Puzzles from Public Domain Stories</title>
+<meta name="description" content="Free printable escape room puzzles and logic games inspired by Sherlock Holmes, Edgar Allan Poe and classic folklore. Download, print and play at home.">
+<meta name="theme-color" content="#1f6feb">
+<link rel="canonical" href="https://imranmulla0267-gif.github.io/enigma-printables/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Enigma Printables — Printable Escape Room Puzzles">
+<meta property="og:description" content="Printable logic puzzles based on public domain stories. Solve at home with friends and family.">
+<meta property="og:url" content="https://imranmulla0267-gif.github.io/enigma-printables/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Enigma Printables","url":"https://imranmulla0267-gif.github.io/enigma-printables/","description":"Printable escape room puzzles and logic games inspired by public domain literature."}
+</script>
+<style>
+:root{
+  --bg:#f7f5f0;--card:#fff;--text:#161616;--muted:#5c5c5c;--border:#e4e0d8;
+  --accent:#1f6feb;--accent2:#8a5cf6;--shadow:0 6px 24px rgba(0,0,0,.07);--r:16px;
+}
+[data-theme="dark"]{
+  --bg:#0b0f14;--card:#121821;--text:#e9eef5;--muted:#9aa7b6;--border:#1e2833;
+  --accent:#6ea8ff;--accent2:#b18cff;--shadow:0 8px 30px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.65;overflow-x:hidden;transition:background .3s,color .3s}
+#bgCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,7vw,3.2rem);margin:.4em 0}
+h2{font-size:clamp(1.5rem,5vw,2.1rem)}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:12px 18px;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.brand{font-weight:800;font-size:1.05rem;text-decoration:none;color:var(--text);white-space:nowrap}
+nav{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:600;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+#themeBtn{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text);
+  border-radius:999px;padding:7px 13px;font-size:.85rem;font-weight:700;white-space:nowrap}
+#themeBtn:hover{border-color:var(--accent)}
+main{max-width:900px;margin:0 auto;padding:0 18px 60px}
+.hero{text-align:center;padding:60px 0 30px}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:600px;margin:0 auto 26px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;
+  border:1px solid var(--accent);background:var(--accent);color:#fff;transition:transform .2s,opacity .2s;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--border)}
+.section{padding:44px 0;border-top:1px solid var(--border)}
+.lead{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.card h3{margin:.1em 0 .4em;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tag{font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.lock{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px;margin-top:16px;box-shadow:var(--shadow)}
+.lock.solved{border-color:#22c55e}
+.lock h3{margin-top:0;font-size:1.05rem}
+.cipher{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:1.15rem;letter-spacing:.14em;
+  background:color-mix(in srgb,var(--accent) 10%,transparent);padding:12px;border-radius:10px;text-align:center;margin:12px 0}
+.hint{color:var(--muted);font-size:.9rem}
+input[type=text]{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--border);
+  background:var(--bg);color:var(--text);font-size:1rem;margin:10px 0}
+input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px}
+.opts{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.opt{cursor:pointer;border:1px solid var(--border);background:var(--bg);color:var(--text);
+  border-radius:10px;padding:10px 16px;font-weight:600}
+.opt:hover{border-color:var(--accent)}
+.msg{font-weight:700;font-size:.92rem;margin:8px 0 0;min-height:1.2em}
+.msg.ok{color:#22c55e}.msg.bad{color:#ef4444}
+#vaultResult{text-align:center;font-size:1.15rem;font-weight:800;min-height:1.6em;margin-top:22px}
+footer{border-top:1px solid var(--border);text-align:center;padding:26px 18px;color:var(--muted);font-size:.88rem}
+@media print{
+  header,#bgCanvas,.hero,.btns,footer,.section:not(#puzzles){display:none!important}
+  body{background:#fff;color:#000}
+  .lock{box-shadow:none;border:1px solid #999;page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div class="wrap">
+<header>
+  <a class="brand" href="#top">🔐 Enigma Printables</a>
+  <nav>
+    <a href="#puzzles">Puzzles</a>
+    <a href="#play">Play</a>
+    <a href="#about">About</a>
+    <a href="#policies">Policies</a>
+  </nav>
+  <button id="themeBtn" aria-label="Toggle dark mode">🌙 Dark</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Escape the Ordinary</h1>
+    <p>Printable logic puzzles and home escape‑room kits built on public domain stories — Sherlock Holmes, Edgar Allan Poe, and old folklore. No app, no account. Just print and play.</p>
+    <div class="btns">
+      <a class="btn" href="#play">Try a puzzle now</a>
+      <a class="btn ghost" href="#puzzles">Browse the library</a>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>📥 Print</h3><p>Every puzzle has a print‑friendly layout. Hit print, grab scissors, done.</p></div>
+      <div class="card"><h3>🧩 Solve</h3><p>Each lock is pure logic — ciphers, sequences and deduction. No guessing required.</p></div>
+      <div class="card"><h3>🎉 Play together</h3><p>Designed for 2–5 players. Perfect for family nights, classrooms and birthdays.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="puzzles">
+    <h2>Puzzle library</h2>
+    <p class="lead">Free packs, print‑ready. More added every month.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>The Baskerville Cipher</h3>
+        <p>A coded note found on the moors. Decode it before the hound returns.</p>
+        <div class="tags"><span class="tag">Medium</span><span class="tag">15 min</span><span class="tag">Cipher</span></div>
+      </div>
+      <div class="card">
+        <h3>The Midnight Vault</h3>
+        <p>Three locks guard the vault. Only clean logic gets you through.</p>
+        <div class="tags"><span class="tag">Easy</span><span class="tag">10 min</span><span class="tag">Logic</span></div>
+      </div>
+      <div class="card">
+        <h3>Poe's Raven Riddle</h3>
+        <p>"Nevermore" is not the answer. Follow the rhyme to the hidden word.</p>
+        <div class="tags"><span class="tag">Hard</span><span class="tag">25 min</span><span class="tag">Deduction</span></div>
+      </div>
+    </div>
+    <div class="btns" style="justify-content:flex-start;margin-top:24px">
+      <button class="btn ghost" onclick="window.print()">🖨️ Print this page</button>
+    </div>
+  </section>
+
+  <section class="section" id="play">
+    <h2>Try a live puzzle</h2>
+    <p class="lead">Three locks, one vault. Solve all three to open it.</p>
+
+    <div class="lock" data-lock="1">
+      <h3>Lock 1 — Caesar Cipher (shift +3)</h3>
+      <div class="cipher">PHVVDJH WR WKH PRRU</div>
+      <p class="hint">Every letter was moved 3 steps forward. Move them back and read the message.</p>
+      <input type="text" id="a1" placeholder="Type the decoded message…" autocomplete="off">
+      <button class="btn" onclick="check1()">Check</button>
+      <p class="msg"></p>
+    </div>
+
+    <div class="lock" data-lock="2">
+      <h3>Lock 2 — Number Sequence</h3>
+      <div class="cipher">2, 6, 12, 20, 30, ?</div>
+      <p class="hint">Find the next number in the pattern.</p>
+      <input type="text" id="a2" placeholder="Next number…" autocomplete="off">
+      <button class="btn" onclick="check2()">Check</button>
+      <p class="msg"></p>
+    </div>
+
+    <div class="lock" data-lock="3">
+      <h3>Lock 3 — The Three Boxes</h3>
+      <p class="hint">Three boxes are labelled <b>GOLD</b>, <b>SILVER</b> and <b>GOLD + SILVER</b>. Every label is wrong. You may open exactly one box and take out one coin. Which box should you open to know what's inside all three?</p>
+      <div class="opts">
+        <button class="opt" onclick="check3('A')">A) GOLD</button>
+        <button class="opt" onclick="check3('B')">B) SILVER</button>
+        <button class="opt" onclick="check3('C')">C) GOLD + SILVER</button>
+      </div>
+      <p class="msg"></p>
+    </div>
+
+    <p id="vaultResult"></p>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About</h2>
+    <p>Enigma Printables is a small independent project that turns classic, copyright‑expired stories into original printable puzzle packs. Everything here is written from scratch — no copied worksheets, no hidden paywalls.</p>
+    <p>Why public domain? Because a story that belongs to everyone is the perfect starting point for a puzzle that anyone, anywhere can play.</p>
+  </section>
+
+  <section class="section" id="policies">
+    <h2>Policies</h2>
+    <h3>Privacy Policy</h3>
+    <p>This site does not collect personal data, run tracking pixels, or store cookies beyond a single local setting that remembers your light/dark preference (kept in your own browser). If hosting analytics are enabled, they are aggregate and anonymous.</p>
+    <h3>Disclaimer</h3>
+    <p>All puzzles are original work or adapted from public domain sources. Content is provided "as is" for personal, non‑commercial use. We are not liable for printing errors or any outcome of using this material.</p>
+    <h3>Affiliate &amp; External Links</h3>
+    <p>Some outbound links may be affiliate links. If you buy through them we may earn a small commission at no extra cost to you. Links to external sites are not under our control.</p>
+    <h3>Terms of Use</h3>
+    <p>You may print and use puzzles for personal and classroom use. Reselling or republishing the files as your own is not permitted.</p>
+    <h3>Contact</h3>
+    <p>Questions or a broken puzzle? Open an issue on the <a href="https://github.com/imranmulla0267-gif/enigma-printables/issues">GitHub repository</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Enigma Printables · Made for puzzle lovers everywhere</p>
+</footer>
+</div>
+
+<script>
+/* ---------- Theme ---------- */
+var root = document.documentElement;
+function applyTheme(t){
+  root.setAttribute('data-theme', t);
+  try{ localStorage.setItem('ep-theme', t); }catch(e){}
+  document.getElementById('themeBtn').textContent = t === 'dark' ? '☀️ Light' : '🌙 Dark';
+}
+(function(){
+  var saved = null;
+  try{ saved = localStorage.getItem('ep-theme'); }catch(e){}
+  if(!saved) saved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  applyTheme(saved);
+})();
+document.getElementById('themeBtn').addEventListener('click', function(){
+  applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+});
+
+/* ---------- Animated logic-network background ---------- */
+(function(){
+  var c = document.getElementById('bgCanvas'), ctx = c.getContext('2d');
+  var w, h, nodes = [], raf, reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function isDark(){ return root.getAttribute('data-theme') === 'dark'; }
+  function build(){
+    var count = Math.max(24, Math.min(70, Math.round((w * h) / 24000)));
+    nodes = [];
+    for(var i = 0; i < count; i++){
+      nodes.push({
+        x: Math.random() * w, y: Math.random() * h,
+        vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
+        r: Math.random() * 1.5 + .7
+      });
+    }
+  }
+  function resize(){
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = c.clientWidth; h = c.clientHeight;
+    c.width = w * dpr; c.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    build(); draw();
+  }
+  function draw(){
+    ctx.clearRect(0, 0, w, h);
+    var dark = isDark();
+    var dot  = dark ? 'rgba(110,168,255,.55)' : 'rgba(31,111,235,.45)';
+    var line = dark ? 'rgba(150,190,255,' : 'rgba(31,111,235,';
+    for(var i = 0; i < nodes.length; i++){
+      var n = nodes[i];
+      if(!reduce){
+        n.x += n.vx; n.y += n.vy;
+        if(n.x < 0 || n.x > w) n.vx *= -1;
+        if(n.y < 0 || n.y > h) n.vy *= -1;
+      }
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+      ctx.fillStyle = dot; ctx.fill();
+      for(var j = i + 1; j < nodes.length; j++){
+        var m = nodes[j], dx = n.x - m.x, dy = n.y - m.y, d2 = dx * dx + dy * dy;
+        if(d2 < 16000){
+          ctx.strokeStyle = line + ((1 - d2 / 16000) * .3).toFixed(3) + ')';
+          ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(n.x, n.y); ctx.lineTo(m.x, m.y); ctx.stroke();
+        }
+      }
+    }
+  }
+  function loop(){ draw(); raf = requestAnimationFrame(loop); }
+  function start(){
+    if(reduce){ draw(); return; }
+    if(!raf) loop();
+  }
+  window.addEventListener('resize', resize);
+  document.addEventListener('visibilitychange', function(){
+    if(document.hidden){ cancelAnimationFrame(raf); raf = null; }
+    else start();
+  });
+  document.getElementById('themeBtn').addEventListener('click', draw);
+  resize(); start();
+})();
+
+/* ---------- Vault puzzle logic ---------- */
+var solved = { 1: false, 2: false, 3: false };
+function norm(s){ return s.toUpperCase().replace(/[^A-Z0-9]/g, ''); }
+function mark(lock, ok){
+  var box = document.querySelector('[data-lock="' + lock + '"]');
+  var msg = box.querySelector('.msg');
+  if(ok){
+    solved[lock] = true;
+    box.classList.add('solved');
+    msg.textContent = '✅ Correct — lock open.';
+    msg.className = 'msg ok';
+  } else {
+    msg.textContent = '❌ Not quite. Try again.';
+    msg.className = 'msg bad';
+  }
+  if(solved[1] && solved[2] && solved[3]){
+    var r = document.getElementById('vaultResult');
+    r.textContent = '🎉 Vault open! The secret code is 4-2-9-1.';
+    r.style.color = '#22c55e';
+  }
+}
+function check1(){ mark(1, norm(document.getElementById('a1').value) === 'MESSAGETOTHEMOOR'); }
+function check2(){ mark(2, norm(document.getElementById('a2').value) === '42'); }
+function check3(v){ mark(3, v === 'C'); }
+document.getElementById('a1').addEventListener('keydown', function(e){ if(e.key === 'Enter') check1(); });
+document.getElementById('a2').addEventListener('keydown', function(e){ if(e.key === 'Enter') check2(); });
+</script>
+</body>
+</html>
