@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imranmulla0267-gif.github.io/enigma-printables/sitemap.xml
