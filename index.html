@@ -3,86 +3,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Enigma Printables — Printable Escape Room Puzzles from Public Domain Stories</title>
-<meta name="description" content="Free printable escape room puzzles and logic games inspired by Sherlock Holmes, Edgar Allan Poe and classic folklore. Download, print and play at home.">
+<title>Enigma Printables — Printable Escape Room Puzzles &amp; Games</title>
+<meta name="description" content="Free printable escape room puzzles and logic games from public domain stories.">
 <meta name="theme-color" content="#1f6feb">
 <link rel="canonical" href="https://imranmulla0267-gif.github.io/enigma-printables/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Enigma Printables — Printable Escape Room Puzzles">
-<meta property="og:description" content="Printable logic puzzles based on public domain stories. Solve at home with friends and family.">
+<meta property="og:description" content="Printable logic puzzles based on public domain stories.">
 <meta property="og:url" content="https://imranmulla0267-gif.github.io/enigma-printables/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Enigma Printables","url":"https://imranmulla0267-gif.github.io/enigma-printables/","description":"Printable escape room puzzles and logic games inspired by public domain literature."}
+{"@context":"https://schema.org","@type":"WebSite","name":"Enigma Printables","url":"https://imranmulla0267-gif.github.io/enigma-printables/","description":"Printable escape room puzzles and logic games."}
 </script>
 <style>
-:root{
-  --bg:#f7f5f0;--card:#fff;--text:#161616;--muted:#5c5c5c;--border:#e4e0d8;
-  --accent:#1f6feb;--accent2:#8a5cf6;--shadow:0 6px 24px rgba(0,0,0,.07);--r:16px;
-}
-[data-theme="dark"]{
-  --bg:#0b0f14;--card:#121821;--text:#e9eef5;--muted:#9aa7b6;--border:#1e2833;
-  --accent:#6ea8ff;--accent2:#b18cff;--shadow:0 8px 30px rgba(0,0,0,.55);
-}
-*{box-sizing:border-box}
+:root{--bg:#f7f5f0;--card:#fff;--text:#161616;--muted:#5c5c5c;--border:#e4e0d8;--accent:#1f6feb;--accent2:#8a5cf6;--shadow:0 6px 24px rgba(0,0,0,.07);--r:16px}
+[data-theme="dark"]{--bg:#0b0f14;--card:#121821;--text:#e9eef5;--muted:#9aa7b6;--border:#1e2833;--accent:#6ea8ff;--accent2:#b18cff;--shadow:0 8px 30px rgba(0,0,0,.55)}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  line-height:1.65;overflow-x:hidden;transition:background .3s,color .3s}
+body{min-height:100vh;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden;transition:background .3s,color .3s}
 #bgCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .wrap{position:relative;z-index:1}
 h1,h2,h3{line-height:1.2;letter-spacing:-.02em}
 h1{font-size:clamp(2rem,7vw,3.2rem);margin:.4em 0}
 h2{font-size:clamp(1.5rem,5vw,2.1rem)}
-a{color:var(--accent)}
-header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
-  gap:12px;padding:12px 18px;background:color-mix(in srgb,var(--bg) 82%,transparent);
-  backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-.brand{font-weight:800;font-size:1.05rem;text-decoration:none;color:var(--text);white-space:nowrap}
-nav{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none}
+a{color:var(--accent);text-decoration:none}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.brand{font-weight:800;font-size:1.05rem;color:var(--text);white-space:nowrap;display:flex;align-items:center;gap:6px}
+.brand em{font-style:normal;color:var(--accent);font-size:.9rem}
+nav{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-nav a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:600;white-space:nowrap}
-nav a:hover{color:var(--accent)}
-#themeBtn{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text);
-  border-radius:999px;padding:7px 13px;font-size:.85rem;font-weight:700;white-space:nowrap}
+nav a{font-size:.88rem;font-weight:600;color:var(--muted);white-space:nowrap;padding:4px 8px;border-radius:999px;transition:.2s}
+nav a:hover,nav a.active{color:var(--bg);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+#themeBtn{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:7px 13px;font-size:.85rem;font-weight:700;white-space:nowrap}
 #themeBtn:hover{border-color:var(--accent)}
-main{max-width:900px;margin:0 auto;padding:0 18px 60px}
+main{max-width:960px;margin:0 auto;padding:0 18px 70px}
 .hero{text-align:center;padding:60px 0 30px}
-.hero p{color:var(--muted);font-size:1.1rem;max-width:600px;margin:0 auto 26px}
-.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;
-  border:1px solid var(--accent);background:var(--accent);color:#fff;transition:transform .2s,opacity .2s;cursor:pointer;font-size:1rem}
-.btn:hover{transform:translateY(-2px)}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:620px;margin:0 auto 26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--accent);background:var(--accent);color:#fff;transition:transform .2s,box-shadow .2s;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .btn.ghost{background:transparent;color:var(--text);border-color:var(--border)}
 .section{padding:44px 0;border-top:1px solid var(--border)}
-.lead{color:var(--muted);margin-top:-6px}
+.lead{color:var(--muted);margin-top:-6px;font-size:.95rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);transition:transform .2s;cursor:pointer}
+.card:hover{transform:translateY(-4px)}
 .card h3{margin:.1em 0 .4em;font-size:1.08rem}
-.card p{margin:0;color:var(--muted);font-size:.95rem}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.tag{font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
-  padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tag{font-size:.7rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--accent)}
 .lock{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px;margin-top:16px;box-shadow:var(--shadow)}
 .lock.solved{border-color:#22c55e}
 .lock h3{margin-top:0;font-size:1.05rem}
-.cipher{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:1.15rem;letter-spacing:.14em;
-  background:color-mix(in srgb,var(--accent) 10%,transparent);padding:12px;border-radius:10px;text-align:center;margin:12px 0}
-.hint{color:var(--muted);font-size:.9rem}
-input[type=text]{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--border);
-  background:var(--bg);color:var(--text);font-size:1rem;margin:10px 0}
+.cipher{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:1.12rem;letter-spacing:.13em;background:color-mix(in srgb,var(--accent) 9%,transparent);padding:10px;border-radius:8px;text-align:center;margin:8px 0}
+.hint{color:var(--muted);font-size:.88rem}
+input[type=text]{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:.95rem;margin:6px 0}
 input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px}
-.opts{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
-.opt{cursor:pointer;border:1px solid var(--border);background:var(--bg);color:var(--text);
-  border-radius:10px;padding:10px 16px;font-weight:600}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.opt{cursor:pointer;border:1px solid var(--border);background:var(--bg);color:var(--text);border-radius:8px;padding:8px 14px;font-weight:600;font-size:.9rem}
 .opt:hover{border-color:var(--accent)}
-.msg{font-weight:700;font-size:.92rem;margin:8px 0 0;min-height:1.2em}
+.msg{font-weight:700;font-size:.85rem;margin:4px 0 0;min-height:1.1em}
 .msg.ok{color:#22c55e}.msg.bad{color:#ef4444}
-#vaultResult{text-align:center;font-size:1.15rem;font-weight:800;min-height:1.6em;margin-top:22px}
-footer{border-top:1px solid var(--border);text-align:center;padding:26px 18px;color:var(--muted);font-size:.88rem}
-@media print{
-  header,#bgCanvas,.hero,.btns,footer,.section:not(#puzzles){display:none!important}
+#vaultResult{text-align:center;font-size:1.1rem;font-weight:800;min-height:1.5em;margin-top:16px;color:#16a34a}
+#arcade{margin-top:32px}
+.puzzle-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:22px;margin:12px 0;position:relative;box-shadow:var(--shadow)}
+.puzzle-card.easy{border-left:4px solid #34d399}
+.puzzle-card.medium{border-left:4px solid #f6e05e}
+.puzzle-card.hard{border-left:4px solid #f87171}
+.puzzle-card .level{position:absolute;top:10px;right:10px;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 6px;border-radius:4px;color:#fff;background:rgba(0,0,0,.5)}
+.puzzle-card.easy .level{background:rgba(52,211,153,.8)}
+.puzzle-card.medium .level{background:rgba(246,224,94,.8)}
+.puzzle-card.hard .level{background:rgba(248,113,113,.8)}
+.puzzle-card h4{margin:.2em 0 .3em;font-size:1.1rem}
+.puzzle-card .desc{color:var(--muted);font-size:.9rem;line-height:1.5}
+.puzzle-card .stats{font-size:.78rem;color:var(--muted);margin-top:6px}
+.puzzle-card .emoji{position:absolute;right:12px;bottom:12;font-size:1.5rem;opacity:0;transition:opacity .3s}
+.puzzle-card.finished .emoji{opacity:1}
+@media print{header,#bgCanvas,.hero,.btns,footer,.section:not(#puzzles){display:none!important}
   body{background:#fff;color:#000}
   .lock{box-shadow:none;border:1px solid #999;page-break-inside:avoid}
 }
@@ -94,8 +91,9 @@ footer{border-top:1px solid var(--border);text-align:center;padding:26px 18px;co
 <header>
   <a class="brand" href="#top">🔐 Enigma Printables</a>
   <nav>
-    <a href="#puzzles">Puzzles</a>
-    <a href="#play">Play</a>
+    <a href="#top" class="active">Home</a>
+    <a href="#games">Games</a>
+    <a href="#puzzles">Puzzle Library</a>
     <a href="#about">About</a>
     <a href="#policies">Policies</a>
   </nav>
@@ -105,10 +103,10 @@ footer{border-top:1px solid var(--border);text-align:center;padding:26px 18px;co
 <main id="top">
   <section class="hero">
     <h1>Escape the Ordinary</h1>
-    <p>Printable logic puzzles and home escape‑room kits built on public domain stories — Sherlock Holmes, Edgar Allan Poe, and old folklore. No app, no account. Just print and play.</p>
+    <p>Printable logic puzzles and home‑escape‑room kits built on public domain stories — Sherlock Holmes, Edgar Allan Poe, old folklore. No app, no account. Just print and play.</p>
     <div class="btns">
       <a class="btn" href="#play">Try a puzzle now</a>
-      <a class="btn ghost" href="#puzzles">Browse the library</a>
+      <a class="btn ghost" href="#games">Browse the arcade</a>
     </div>
   </section>
 
@@ -121,25 +119,19 @@ footer{border-top:1px solid var(--border);text-align:center;padding:26px 18px;co
     </div>
   </section>
 
+  <section class="section" id="games">
+    <h2>Game Arcade 🎮</h2>
+    <p class="lead">50 puzzles with 3 difficulty levels each. Unlock new levels as you play. Earn smart emoji badges!</p>
+    <div id="arcade" class="grid"></div>
+  </section>
+
   <section class="section" id="puzzles">
-    <h2>Puzzle library</h2>
+    <h2>Puzzle Library</h2>
     <p class="lead">Free packs, print‑ready. More added every month.</p>
     <div class="grid">
-      <div class="card">
-        <h3>The Baskerville Cipher</h3>
-        <p>A coded note found on the moors. Decode it before the hound returns.</p>
-        <div class="tags"><span class="tag">Medium</span><span class="tag">15 min</span><span class="tag">Cipher</span></div>
-      </div>
-      <div class="card">
-        <h3>The Midnight Vault</h3>
-        <p>Three locks guard the vault. Only clean logic gets you through.</p>
-        <div class="tags"><span class="tag">Easy</span><span class="tag">10 min</span><span class="tag">Logic</span></div>
-      </div>
-      <div class="card">
-        <h3>Poe's Raven Riddle</h3>
-        <p>"Nevermore" is not the answer. Follow the rhyme to the hidden word.</p>
-        <div class="tags"><span class="tag">Hard</span><span class="tag">25 min</span><span class="tag">Deduction</span></div>
-      </div>
+      <div class="card"><h3>The Baskerville Cipher</h3><p>A coded note found on the moors. Decode it before the hound returns.</p><div class="tags"><span class="tag">Medium</span><span class="tag">15 min</span><span class="tag">Cipher</span></div></div>
+      <div class="card"><h3>The Midnight Vault</h3><p>Three locks guard the vault. Only clean logic gets you through.</p><div class="tags"><span class="tag">Easy</span><span class="tag">10 min</span><span class="tag">Logic</span></div></div>
+      <div class="card"><h3>Poe's Raven Riddle</h3><p>"Nevermore" is not the answer. Follow the rhyme to the hidden word.</p><div class="tags"><span class="tag">Hard</span><span class="tag">25 min</span><span class="tag">Deduction</span></div></div>
     </div>
     <div class="btns" style="justify-content:flex-start;margin-top:24px">
       <button class="btn ghost" onclick="window.print()">🖨️ Print this page</button>
@@ -190,23 +182,44 @@ footer{border-top:1px solid var(--border);text-align:center;padding:26px 18px;co
 
   <section class="section" id="policies">
     <h2>Policies</h2>
+
+    <!-- Privacy Policy -->
     <h3>Privacy Policy</h3>
     <p>This site does not collect personal data, run tracking pixels, or store cookies beyond a single local setting that remembers your light/dark preference (kept in your own browser). If hosting analytics are enabled, they are aggregate and anonymous.</p>
+    <p><em>If you have any questions or concerns about this privacy notice, please <strong>contact us</strong> at the details below.</em></p>
+
+    <!-- Disclaimer -->
     <h3>Disclaimer</h3>
     <p>All puzzles are original work or adapted from public domain sources. Content is provided "as is" for personal, non‑commercial use. We are not liable for printing errors or any outcome of using this material.</p>
+
+    <!-- Affiliate & External Links -->
     <h3>Affiliate &amp; External Links</h3>
     <p>Some outbound links may be affiliate links. If you buy through them we may earn a small commission at no extra cost to you. Links to external sites are not under our control.</p>
+
+    <!-- Terms of Use -->
     <h3>Terms of Use</h3>
     <p>You may print and use puzzles for personal and classroom use. Reselling or republishing the files as your own is not permitted.</p>
+
+    <!-- Contact (added per Google’s policy) -->
     <h3>Contact</h3>
-    <p>Questions or a broken puzzle? Open an issue on the <a href="https://github.com/imranmulla0267-gif/enigma-printables/issues">GitHub repository</a>.</p>
+    <p>If you need to reach us, here are our details:</p>
+    <ul>
+      <li><strong>Name:</strong> Imran</li>
+      <li><strong>Phone:</strong> 7304173108</li>
+      <li><strong>Email:</strong> <a href="mailto:mullaimran7304@gmail.com">mullaimran7304@gmail.com</a></li>
+    </ul>
+    <p style="font-size:.85rem; color:var(--muted); margin-top:12px;">
+      This contact information is provided so that users can get in touch for support, questions, or feedback, in accordance with Google’s developer program policies.
+    </p>
+
   </section>
 </main>
 
 <footer>
   <p>© 2025 Enigma Printables · Made for puzzle lovers everywhere</p>
+  <!-- Reset‑progress button (optional) -->
+  <!-- <button id="resetBtn" style="margin-left:auto;padding:6px 12px;font-size:.8rem;">Reset Progress</button> -->
 </footer>
-</div>
 
 <script>
 /* ---------- Theme ---------- */
@@ -226,7 +239,7 @@ document.getElementById('themeBtn').addEventListener('click', function(){
   applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
 });
 
-/* ---------- Animated logic-network background ---------- */
+/* ---------- Animated background ---------- */
 (function(){
   var c = document.getElementById('bgCanvas'), ctx = c.getContext('2d');
   var w, h, nodes = [], raf, reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -235,11 +248,7 @@ document.getElementById('themeBtn').addEventListener('click', function(){
     var count = Math.max(24, Math.min(70, Math.round((w * h) / 24000)));
     nodes = [];
     for(var i = 0; i < count; i++){
-      nodes.push({
-        x: Math.random() * w, y: Math.random() * h,
-        vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
-        r: Math.random() * 1.5 + .7
-      });
+      nodes.push({x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3, r: Math.random() * 1.5 + .7});
     }
   }
   function resize(){
@@ -252,15 +261,11 @@ document.getElementById('themeBtn').addEventListener('click', function(){
   function draw(){
     ctx.clearRect(0, 0, w, h);
     var dark = isDark();
-    var dot  = dark ? 'rgba(110,168,255,.55)' : 'rgba(31,111,235,.45)';
+    var dot = dark ? 'rgba(110,168,255,.55)' : 'rgba(31,111,235,.45)';
     var line = dark ? 'rgba(150,190,255,' : 'rgba(31,111,235,';
     for(var i = 0; i < nodes.length; i++){
       var n = nodes[i];
-      if(!reduce){
-        n.x += n.vx; n.y += n.vy;
-        if(n.x < 0 || n.x > w) n.vx *= -1;
-        if(n.y < 0 || n.y > h) n.vy *= -1;
-      }
+      if(!reduce){ n.x += n.vx; n.y += n.vy; if(n.x < 0 || n.x > w) n.vx *= -1; if(n.y < 0 || n.y > h) n.vy *= -1; }
       ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
       ctx.fillStyle = dot; ctx.fill();
       for(var j = i + 1; j < nodes.length; j++){
@@ -287,9 +292,11 @@ document.getElementById('themeBtn').addEventListener('click', function(){
   resize(); start();
 })();
 
-/* ---------- Vault puzzle logic ---------- */
-var solved = { 1: false, 2: false, 3: false };
+/* ---------- norm helper ---------- */
 function norm(s){ return s.toUpperCase().replace(/[^A-Z0-9]/g, ''); }
+
+/* ---------- Vault puzzle logic ---------- */
+var solved = {1:false, 2:false, 3:false};
 function mark(lock, ok){
   var box = document.querySelector('[data-lock="' + lock + '"]');
   var msg = box.querySelector('.msg');
@@ -304,7 +311,7 @@ function mark(lock, ok){
   }
   if(solved[1] && solved[2] && solved[3]){
     var r = document.getElementById('vaultResult');
-    r.textContent = '🎉 Vault open! The secret code is 4-2-9-1.';
+    r.textContent = '🎉 Vault open! The secret code is 4‑2‑9‑1.';
     r.style.color = '#22c55e';
   }
 }
@@ -313,6 +320,122 @@ function check2(){ mark(2, norm(document.getElementById('a2').value) === '42'); 
 function check3(v){ mark(3, v === 'C'); }
 document.getElementById('a1').addEventListener('keydown', function(e){ if(e.key === 'Enter') check1(); });
 document.getElementById('a2').addEventListener('keydown', function(e){ if(e.key === 'Enter') check2(); });
+
+/* ---------- GAME ARCADE (50 games, 3 levels each) ---------- */
+(function(){
+  var arcadeData = [
+    {id:1, l1:{q:'8+7=?',a:'15',h:'Add them up.'}, l2:{q:'12+9=?',a:'21',h:'Add tens first.'}, l3:{q:'15+18=?',a:'33',h:'Double-digit carry.'}, e:'🧩'},
+    {id:2, l1:{q:'Capital of France?',a:'Paris',h:'Think Eiffel.'}, l2:{q:'Capital of Italy?',a:'Rome',h:'Boot shaped.'}, l3:{q:'Capital of Spain?',a:'Madrid',h:'Royal palace.'}, e:'🎉'},
+    {id:3, l1:{q:'Smallest prime?',a:'2',h:'It is even.'}, l2:{q:'Even prime >2?',a:'none',h:'Only 2 is prime.'}, l3:{q:'Sum of first 4 primes?',a:'17',h:'2+3+5+7.'}, e:'🧠'},
+    {id:4, l1:{q:'Months in a year?',a:'12',h:'Calendar.'}, l2:{q:'Seasons in a year?',a:'4',h:'Spring,Summer,Autumn,Winter.'}, l3:{q:'Days in a leap year?',a:'366',h:'Divisible by 4.'}, e:'✨'},
+    {id:5, l1:{q:'Mona Lisa painter?',a:'Leonardo',h:'First name.'}, l2:{q:'Last name of Mona Lisa painter?',a:'da Vinci',h:'Italian Renaissance.'}, l3:{q:'Painting before Mona Lisa?',a:'The Last Supper',h:'Leonardo again.'}, e:'🚀'},
+    {id:6, l1:{q:'Largest planet?',a:'Jupiter',h:'Gas giant.'}, l2:{q:'Second largest?',a:'Saturn',h:'Rings.'}, l3:{q:'Planet with most moons?',a:'Jupiter',h:'Current count 95.'}, e:'🧩'},
+    {id:7, l1:{q:'6×7=?',a:'42',h:'Table.'}, l2:{q:'7×8=?',a:'56',h:'Table.'}, l3:{q:'9×9=?',a:'81',h:'Table.'}, e:'🎉'},
+    {id:8, l1:{q:'WW2 ended in?',a:'1945',h:'History.'}, l2:{q:'Cold War started?',a:'1947',h:'Post-WW2.'}, l3:{q:'Berlin Wall fell?',a:'1989',h:'History.'}, e:'🧠'},
+    {id:9, l1:{q:'Hamlet author?',a:'Shakespeare',h:'Playwright.'}, l2:{q:'Other Shakespeare tragedy?',a:'Macbeth',h:'Scottish.'}, l3:{q:'Shakespeare sonnets?',a:'154',h:'Total.'}, e:'✨'},
+    {id:10, l1:{q:'Speed of light (km/s)?',a:'300000',h:'Fastest thing.'}, l2:{q:'Sound speed (m/s)?',a:'343',h:'Air at 20°C.'}, l3:{q:'Escape velocity Earth (km/s)?',a:'11.2',h:'Gravity.'}, e:'🚀'},
+    {id:11, l1:{q:'Element O atomic number?',a:'8',h:'Periodic table.'}, l2:{q:'Element with atomic number 17?',a:'Chlorine',h:'Salt.'}, l3:{q:'Noble gas next to O?',a:'Neon',h:'Group 18.'}, e:'🧩'},
+    {id:12, l1:{q:'Biggest ocean?',a:'Pacific',h:'Largest.'}, l2:{q:'Deepest point?',a:'Mariana Trench',h:'Challenger Deep.'}, l3:{q:'Ocean covering % of Earth?',a:'71',h:'Percent.'}, e:'🎉'},
+    {id:13, l1:{q:'Ping pong ball holes?',a:'2',h:'Pairs.'}, l2:{q:'Table tennis invented?',a:'1890s',h:'England.'}, l3:{q:'Olympic sport since?',a:'1988',h:'Seoul.'}, e:'✨'},
+    {id:14, l1:{q:'What is 15-9?',a:'6',h:'Subtract.'}, l2:{q:'What is 23-14?',a:'9',h:'Borrow.'}, l3:{q:'What is 100-57?',a:'43',h:'Subtract.'}, e:'🧩'},
+    {id:15, l1:{q:'Who wrote "Alice"?',a:'Lewis Carroll',h:'Fantasy.'}, l2:{q:'Pen name?',a:'Charles Lutwidge Dodgson',h:'Real name.'}, l3:{q:'Sequel title?',a:'Through the Looking-Glass',h:'Famous.'}, e:'🚀'},
+    {id:16, l1:{q:'Capital of Australia?',a:'Canberra',h:'Southern.'}, l2:{q:'Largest city?',a:'Sydney',h:'Harbour.'}, l3:{q:'Capital of Australia?',a:'Australian Capital Territory',h:'Canberra.'}, e:'🧠'},
+    {id:17, l1:{q:'How many hearts does an octopus have?',a:'3',h:'Marine.'}, l2:{q:'Octopus brain?',a:'9 brains',h:'Distributed.'}, l3:{q:'Blue blood?',a:'Copper based.',h:'Physiology.'}, e:'✨'},
+    {id:18, l1:{q:'What is the square root of 64?',a:'8',h:'Math.'}, l2:{q:'Square root of 144?',a:'12',h:'Math.'}, l3:{q:'Square root of 2?',a:'1.414',h:'Irrational.'}, e:'🧩'},
+    {id:19, l1:{q:'Longest river in Africa?',a:'Nile',h:'North.'}, l2:{q:'Longest in South America?',a:'Amazon',h:'Debate.'}, l3:{q:'Longest in Asia?',a:'Yangtze',h:'Length.'}, e:'🎉'},
+    {id:20, l1:{q:'Who painted "Starry Night"?',a:'Van Gogh',h:'Post‑impressionist.'}, l2:{q:'Post‑impressionist movement?',a:'Late 19th century.',h:'Art history.'}, l3:{q:'Vincent van Gogh birth year?',a:'1853',h:'Bio.'}, e:'🚀'},
+    {id:21, l1:{q:'What is 8 squared?',a:'64',h:'Power.'}, l2:{q:'What is 7 cubed?',a:'343',h:'Power.'}, l3:{q:'What is 5 to the fourth?',a:'625',h:'Power.'}, e:'🧩'},
+    {id:22, l1:{q:'Smallest country?',a:'Vatican City',h:'City-state.'}, l2:{q:'Second smallest?',a:'Monaco',h:'City-state.'}, l3:{q:'Microstate in Europe?',a:'Liechtenstein',h:'Alpine.'}, e:'🧠'},
+    {id:23, l1:{q:'How many sides does a hexagon have?',a:'6',h:'Geometry.'}, l2:{q:'Regular polygon with 7 sides?',a:'Heptagon',h:'Greek.'}, l3:{q:'10-sided polygon?',a:'Decagon',h:'Geometry.'}, e:'✨'},
+    {id:24, l1:{q:'Who discovered gravity?',a:'Newton',h:'Apple.'}, l2:{q:'Universal gravitation?',a:'Newton',h:'Principia.'}, l3:{q:'General relativity?',a:'Einstein',h:'1915.'}, e:'🚀'},
+    {id:25, l1:{q:'Capital of Japan?',a:'Tokyo',h:'Sushi.'}, l2:{q:'Former capital?',a:'Kyoto',h:'Imperial.'}, l3:{q:'Current emperor?',a:'Naruhito',h:'Reign 2019.'}, e:'✨'},
+    {id:26, l1:{q:'Who wrote "1984"?',a:'George Orwell',h:'Dystopia.'}, l2:{q:'Author real name?',a:'Eric Arthur Blair',h:'Biography.'}, l3:{q:'Book about animal farm?',a:'Animal Farm',h:'Satire.'}, e:'🧩'},
+    {id:27, l1:{q:'pH of pure water?',a:'7',h:'Neutral.'}, l2:{q:'pH of lemon juice?',a:'2',h:'Acid.'}, l3:{q:'pH of baking soda?',a:'9',h:'Base.'}, e:'🧩'},
+    {id:28, l1:{q:'Planets in solar system?',a:'8',h:'Classical.'}, l2:{q:'Dwarf planet?',a:'Pluto',h:'IAU 2006.'}, l3:{q:'Exoplanet count (2024)?',a:'5000+',h:'Astronomy.'}, e:'🧠'},
+    {id:29, l1:{q:'Symphony 5 composer?',a:'Beethoven',h:'Classical.'}, l2:{q:'Key of Symphony 5?',a:'C minor',h:'Music theory.'}, l3:{q:'Famous opening motif?',a:'da-da-da‑dum',h:'Recognisable.'}, e:'🎉'},
+    {id:30, l1:{q:'Capital of Brazil?',a:'Brasilia',h:'South America.'}, l2:{q:'Old capital?',a:'Rio de Janeiro',h:'History.'}, l3:{q:'Capital of Portugal?',a:'Lisbon',h:'Iberian.'}, e:'🧩'},
+    {id:31, l1:{q:'States in the US?',a:'50',h:'USA.'}, l2:{q:'Most populous?',a:'California',h:'Pop.'}, l3:{q:'Least populous?',a:'Wyoming',h:'Area.'}, e:'✨'},
+    {id:32, l1:{q:'Longest side of right triangle?',a:'hypotenuse',h:'Geometry.'}, l2:{q:'Pythagorean theorem?',a:'a²+b²=c²',h:'Math.'}, l3:{q:'Inverse trig?',a:'arcsin',h:'Calculus.'}, e:'🧩'},
+    {id:33, l1:{q:'Who painted the Mona Lisa?',a:'Leonardo',h:'First name.'}, l2:{q:'Mona Lisa location?',a:'Louvre',h:'Paris.'}, l3:{q:'Year painted?',a:'1503-1519',h:'Art history.'}, e:'🚀'},
+    {id:34, l1:{q:'Zeros in a googol?',a:'100',h:'Math.'}, l2:{q:'Googolplex zeros?',a:'googol',h:'Silly.'}, l3:{q:'Graham number digits?',a:'unimaginable',h:'Math.'}, e:'✨'},
+    {id:35, l1:{q:'Hamlet author?',a:'Shakespeare',h:'Play.'}, l2:{q:'Genre?',a:'Tragedy',h:'Drama.'}, l3:{q:'First performance?',a:'1600',h:'Elizabethan.'}, e:'🧠'},
+    {id:36, l1:{q:'Capital of Canada?',a:'Ottawa',h:'North.'}, l2:{q:'Largest city?',a:'Toronto',h:'Pop.'}, l3:{q:'Province?',a:'Ontario',h:'East.'}, e:'🧩'},
+    {id:37, l1:{q:'Spider legs?',a:'8',h:'Arachnid.'}, l2:{q:'Scorpion legs?',a:'8',h:'Arachnid.'}, l3:{q:'Centipede legs?',a:'varies',h:'Many.'}, e:'✨'},
+    {id:38, l1:{q:'Smallest prime number?',a:'2',h:'Even.'}, l2:{q:'Even prime >2?',a:'none',h:'Only 2.'}, l3:{q:'Twin primes?',a:'3,5',h:'Difference 2.'}, e:'🧩'},
+    {id:39, l1:{q:'Penicillin discoverer?',a:'Fleming',h:'Medicine.'}, l2:{q:'Penicillin type?',a:'Antibiotic',h:'Drug.'}, l3:{q:'First infection treated?',a:'Staphylococcus',h:'Bacteria.'}, e:'🚀'},
+    {id:40, l1:{q:'Capital of India?',a:'New Delhi',h:'Asia.'}, l2:{q:'Capital of Pakistan?',a:'Islamabad',h:'South Asia.'}, l3:{q:'Capital of Bangladesh?',a:'Dhaka',h:'East.'}, e:'🧩'},
+    {id:41, l1:{q:'Colors in a rainbow?',a:'7',h:'Spectral.'}, l2:{q:'Visible spectrum?',a:'Red, Orange, Yellow, Green, Blue, Indigo, Violet',h:'Physics.'}, l3:{q:'Rainbow angle?',a:'42°',h:'Optics.'}, e:'✨'},
+    {id:42, l1:{q:'Great Gatsby author?',a:'F. Scott Fitzgerald',h:'Literature.'}, l2:{q:'Published?',a:'1925',h:'Year.'}, l3:{q:'Main theme?',a:'American Dream',h:'Critique.'}, e:'🧠'},
+    {id:43, l1:{q:'Longest river in the world?',a:'Nile',h:'Africa.'}, l2:{q:'Second longest?',a:'Amazon',h:'Debate.'}, l3:{q:'Longest in Europe?',a:'Danube',h:'Length.'}, e:'✨'},
+    {id:44, l1:{q:'Persistence of Memory painter?',a:'Dali',h:'Surreal.'}, l2:{q:'Real name?',a:'Salvador Dalí',h:'Spanish.'}, l3:{q:'Famous symbol?',a:'melting clocks',h:'Art.'}, e:'🧩'},
+    {id:45, l1:{q:'Capital of China?',a:'Beijing',h:'East.'}, l2:{q:'Former capital?',a:'Nanjing',h:'History.'}, l3:{q:'One‑child policy ended?',a:'2015',h:'China.'}, e:'🧩'},
+    {id:46, l1:{q:'Dodecagon sides?',a:'12',h:'Geometry.'}, l2:{q:'15-sided?',a:'pentadecagon',h:'Greek.'}, l3:{q:'Regular icosahedron faces?',a:'20',h:'3‑D.'}, e:'✨'},
+    {id:47, l1:{q:'Four Seasons composer?',a:'Vivaldi',h:'Baroque.'}, l2:{q:'Era?',a:'Baroque (1600-1750)',h:'Music history.'}, l3:{q:'Famous concerto?',a:'Spring',h:'Violin.'}, e:'🎉'},
+    {id:48, l1:{q:'Capital of Russia?',a:'Moscow',h:'Cold.'}, l2:{q:'St. Petersburg?',a:'Second largest.',h:'City.'}, l3:{q:'Kremlin located?',a:'Moscow',h:'Landmark.'}, e:'🧩'},
+    {id:49, l1:{q:'Bones in adult hand?',a:'27',h:'Anatomy.'}, l2:{q:'Bones in foot?',a:'26',h:'Foot.'}, l3:{q:'Bones in face?',a:'14',h:'Skull.'}, e:'✨'},
+    {id:50, l1:{q:'Romeo and Juliet author?',a:'Shakespeare',h:'Classic.'}, l2:{q:'Playhouse?',a:'Globe',h:'Elizabethan.'}, l3:{q:'First performance year?',a:'1597',h:'History.'}, e:'🧩'}
+  ];
+
+  var completedLevels = {};
+  var progressKey = 'enigma-arcade-progress';
+  try{ var ls = localStorage.getItem(progressKey); if(ls) completedLevels = JSON.parse(ls); }catch(e){}
+  function saveProgress(){ try{ localStorage.setItem(progressKey, JSON.stringify(completedLevels)); }catch(e){} }
+
+  function renderArcade(){
+    var container = document.getElementById('arcade');
+    if(!container) return;
+    container.innerHTML = '';
+    arcadeData.forEach(function(p){
+      var level = completedLevels[p.id] || 0;
+      var card = document.createElement('div');
+      card.className = 'puzzle-card ' + (level > 0 ? (level === 1 ? 'medium' : 'hard') : 'easy');
+      card.setAttribute('data-id', p.id);
+      var levelBadge = level === 0 ? 'Level 1' : (level === 1 ? 'Level 2' : 'Level 3');
+      var cur = level === 0 ? p.l1 : (level === 1 ? p.l2 : p.l3);
+      card.innerHTML =
+        '<div class="level">' + levelBadge + '</div>' +
+        '<h4>' + cur.q + '</h4>' +
+        '<p class="desc">' + cur.h + '</p>' +
+        '<div class="stats">Enter answer and click Check.</div>' +
+        '<input type="text" id="arcadya' + p.id + '" placeholder="Your answer" autocomplete="off" style="width:100%;padding:8px;margin:6px 0;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:.95rem">' +
+        '<button class="btn" onclick="checkArcade(' + p.id + ')">Check</button>' +
+        '<div class="msg" style="margin:4px 0 0;"></div>' +
+        '<span class="emoji">' + p.e + '</span>';
+      container.appendChild(card);
+    });
+  }
+
+  window.checkArcade = function(id){
+    var p = arcadeData.find(function(x){ return x.id === id; });
+    if(!p) return;
+    var level = completedLevels[p.id] || 0;
+    var input = document.getElementById('arcadya' + id);
+    if(!input) return;
+    var val = norm(input.value);
+    var cur = level === 0 ? p.l1 : (level === 1 ? p.l2 : p.l3);
+    var card = document.querySelector('.puzzle-card[data-id="' + id + '"]');
+    if(!card) return;
+    var msg = card.querySelector('.msg');
+    if(val === cur.a){
+      msg.textContent = '✅ ' + p.e;
+      msg.className = 'msg ok';
+      if(level < 3){
+        completedLevels[p.id] = level + 1;
+        saveProgress();
+        renderArcade();
+      } else {
+        setTimeout(function(){
+          alert('🎉 All 3 levels of puzzle ' + id + ' completed! You are a true Enigma Master!');
+        }, 300);
+      }
+    } else {
+      msg.textContent = '❌ Try again – hint: ' + cur.h;
+      msg.className = 'msg bad';
+    }
+  };
+
+  renderArcade();
+})();
 </script>
 </body>
 </html>
